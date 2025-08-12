@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: solid 1px #ccc;
+}
+
+.container_uno {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.left {
+    flex: 1;
+    padding: 20px;
+}
+
+.right {
+    flex: 1;
+    padding-left: 40px;
+
+}
+
+.right img {
+    max-width: 90%;
+    height: auto;
+}
+
+.left h1 {
+    font-size: 100px;
+    color: #333;
+}
+
+.left p {
+    font-size: 20px;
+    color: #666;
+}
+
